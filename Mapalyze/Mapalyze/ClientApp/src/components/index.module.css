@@ -1,0 +1,5 @@
+.mainbody{
+    background: linear-gradient(to right, #00a1ff, #00ff8f);
+    justify-content: space-between; /* Distribute items evenly along the horizontal axis */
+    align-items: center; 
+}
